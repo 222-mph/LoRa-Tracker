@@ -22,8 +22,8 @@ const int LED_PIN = 13;         // LED en GPIO 13 (pin seguro, no strapping)
 // ============================================================
 // ===== WIFI =====
 // ============================================================
-const char* ssid     = "Megacable_2.4G_1840";
-const char* password = "gtG3YKu6";
+const char* ssid     = "XXXXXX";
+const char* password = "XXXXXX";
 
 // ============================================================
 // ===== STATE =====
